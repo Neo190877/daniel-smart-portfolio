@@ -49,4 +49,4 @@ My previous roles include Sales Consultant at Byrne Ford Kedron, General Manager
 
 ## Contact
 
-Please contact me via my GitHub profile to discuss relevant opportunities.
+Email: [danielsmart1908@gmail.com](mailto:danielsmart1908@gmail.com)
